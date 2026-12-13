@@ -611,20 +611,6 @@ wheels = [
 ]
 
 [[package]]
-name = "build"
-version = "1.6.1"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "colorama", marker = "os_name == 'nt'" },
-    { name = "packaging" },
-    { name = "pyproject-hooks" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/bd/67/4898a44ea4f3f8e213b0954ec0aa0a16971d62a6212d6ea3931e97115b99/build-1.6.1.tar.gz", hash = "sha256:51cc11666391ab6f092070437ac747002ff46f3e4113a3622177ee6b488bfc53", size = 113427, upload-time = "2026-09-10T07:56:00.417Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/ad/9b/9fb3585dabcd73a1b2a6267f63f62649347c9e6d072c9fde365b105abb2c/build-1.6.1-py3-none-any.whl", hash = "sha256:ecd351a4be9d35a9eaaba244a7687143c9c7d4aea6ac964e7e7ddab20cbcf4e7", size = 31179, upload-time = "2026-09-10T07:55:59.148Z" },
-]
-
-[[package]]
 name = "certifi"
 version = "2026.11.20"
 source = { registry = "https://pypi.org/simple" }
@@ -1670,96 +1656,109 @@ wheels = [
 
 [[package]]
 name = "nab"
-version = "0.0.32"
+version = "0.0.33"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nab-index" },
+    { name = "nab-candidates" },
+    { name = "nab-index", extra = ["urllib3"] },
     { name = "nab-markersets" },
     { name = "nab-project" },
     { name = "nab-provider" },
     { name = "nab-resolver" },
     { name = "packaging" },
     { name = "tomli" },
-    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/af/8ca2139a24ff3d3d10fead0da4f08817deeb4242a9eff8b4fe87b830d73b/nab-0.0.32.tar.gz", hash = "sha256:85f1c6fce731ff60df8ff86db5df9433eefd673387db1414ec6a8d8679efda22", size = 427631, upload-time = "2026-12-01T05:22:12.9Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bd/5f/abd979c8d56c4c488ccd4902c9e96bbc96ad604d313da24d503a77900cbc/nab-0.0.33.tar.gz", hash = "sha256:80d663c60b5bfcdafa04fb256b4429a16e472b286171b32d88e2d3e04e44aa56", size = 427175, upload-time = "2026-12-13T01:29:15.319Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/a9/25b5747fb5699ddf3bd6856ba3502f699e44bc4064ea57d5aabe6bcfc72c/nab-0.0.32-py3-none-any.whl", hash = "sha256:1b2d61520cdb4c0c3a3972bded8b213787f286e500f0a2a4e31039566bcc1978", size = 173299, upload-time = "2026-12-01T05:22:11.742Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/8a/4f319a4b2ef0b7f4cdd918889502325de6e755d49f31ba9f861f88bd43d7/nab-0.0.33-py3-none-any.whl", hash = "sha256:c54063b59cfcdc519d901833b27d2657715fe661b55b67a88a380327bee65e41", size = 173452, upload-time = "2026-12-13T01:29:14.053Z" },
+]
+
+[[package]]
+name = "nab-candidates"
+version = "0.0.33"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "nab-resolver" },
+    { name = "packaging" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/45/44/1b7cb8cea59763d505e236b260eb29d0effa780dd92e67514664a8b8bb03/nab_candidates-0.0.33.tar.gz", hash = "sha256:5c0c9fbdca2ced16c181dc143661dafeeb8c26c59f5f1928d7a0076cc085fc29", size = 68595, upload-time = "2026-12-13T01:28:40.77Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e7/93/1d3e938134f7257afd263b770206da33a1d6ef32cc4905b8109302a84e66/nab_candidates-0.0.33-py3-none-any.whl", hash = "sha256:275683f988ca8eb4242ba074dbb32d24b236b610d7524ed3cb7a8b8e184db952", size = 43986, upload-time = "2026-12-13T01:28:39.163Z" },
 ]
 
 [[package]]
 name = "nab-index"
-version = "0.0.32"
+version = "0.0.33"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nab-provider" },
-    { name = "nab-resolver" },
     { name = "packaging" },
-    { name = "truststore" },
-    { name = "typing-extensions" },
-    { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ea/8c/1f4f2822c2233e85656993f00233a931a8b6891f77a3bd8cf1ff04af41fd/nab_index-0.0.32.tar.gz", hash = "sha256:a20f2fb84f21f933e36701f0df393f14372be1be9d86358a1c982b8ae2f6706d", size = 268814, upload-time = "2026-12-01T05:21:56.868Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/aa/82/ac0e698b81a55bb332b87f98a4f5dc12980cf54cf1dc583ecec9dd92b0e9/nab_index-0.0.33.tar.gz", hash = "sha256:009b548c897b310f311bd26e407d63b15c3a4fabb45e0fea184efd518fa5b694", size = 284303, upload-time = "2026-12-13T01:28:51.834Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/df/a07a038be989c4fe7cdec21dd011273ff8a1715c3a5e5af6e8863f04663a/nab_index-0.0.32-py3-none-any.whl", hash = "sha256:2b414ddca619f18498ce74c298fb5883dc5c7e0e54ec0bbd049a00204b8d1f14", size = 111831, upload-time = "2026-12-01T05:21:54.701Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/b6/56a1825477828115ec49559a74bea5527a9dccaa6bfb96267bcec776a97a/nab_index-0.0.33-py3-none-any.whl", hash = "sha256:b69e351f2d95022722317f529ed598b2227c3f99996c66f8c1a50eb1b219cd79", size = 140917, upload-time = "2026-12-13T01:28:50.419Z" },
+]
+
+[package.optional-dependencies]
+urllib3 = [
+    { name = "truststore" },
+    { name = "urllib3" },
 ]
 
 [[package]]
 name = "nab-markersets"
-version = "0.0.32"
+version = "0.0.33"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "nab-resolver" },
     { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cd/01/3ce31549e839f4a69ed4cf61de234a87f6aa5b74f74955f6b0d6157adfdd/nab_markersets-0.0.32.tar.gz", hash = "sha256:fa4f096bba17eb9f7db37cadc0ded15a90b3029f96bab4c1e31927acc6e3d8f3", size = 111048, upload-time = "2026-12-01T05:21:38.033Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/67/7ef591a9412ef58474cfec0b254cbcdb8504003828b130dcfbf74eaf58d0/nab_markersets-0.0.33.tar.gz", hash = "sha256:130648dccbc5dbafd7834d7260986db078689c24daeb2316e51156d8c08f2968", size = 116434, upload-time = "2026-12-13T01:28:32.17Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/be/252a2fd6a266bd2d02186f50d716f807d681761bd9f40e51fd2a231e360d/nab_markersets-0.0.32-py3-none-any.whl", hash = "sha256:d5adc77d55d4e92457f33229e6b00b943d086a08495b0b28d586ce8d5c1ab6fd", size = 45948, upload-time = "2026-12-01T05:21:36.378Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/ab/21ce4060ede1901094760fe28b28686ebd9f771bfcf05c8d39dd5c77a3be/nab_markersets-0.0.33-py3-none-any.whl", hash = "sha256:d1b5391ce600499a379c09c016f31bacc36665610fd7eb2200c196ea508eb27b", size = 55997, upload-time = "2026-12-13T01:28:31.111Z" },
 ]
 
 [[package]]
 name = "nab-project"
-version = "0.0.32"
+version = "0.0.33"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "build" },
     { name = "installer" },
-    { name = "nab-index" },
+    { name = "nab-candidates" },
+    { name = "nab-index", extra = ["urllib3"] },
     { name = "nab-markersets" },
     { name = "nab-provider" },
     { name = "nab-resolver" },
     { name = "packaging" },
     { name = "pyproject-hooks" },
     { name = "tomli" },
-    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/88/f4/fbb4106f699e466be48af2d8dfe49fdc795ef8acc408c40d1ab86a47f272/nab_project-0.0.32.tar.gz", hash = "sha256:9f00e1b5da6d5e74c789c5e7e7d85a87d66f8376ade5ff730a491178af998a4b", size = 695522, upload-time = "2026-12-01T05:22:04.932Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/22/105ed6b257e3df9a6a082559820612de3f3f3b0b223a68cf002b546e5d7f/nab_project-0.0.33.tar.gz", hash = "sha256:9e6572a219d246323ff0b0643144f500e0dbd5f45d49f17d7a020348d85fe323", size = 694091, upload-time = "2026-12-13T01:29:07.901Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/25/76/62f31a3b379e82906fc5b5dde7cba1f37a07d84ff8fa6fb5a1d2bdfe5862/nab_project-0.0.32-py3-none-any.whl", hash = "sha256:d395f281f61e58a77ba2fbd761308cd2ce04efc4bf4415d35c3bccccdb9ad5b3", size = 225127, upload-time = "2026-12-01T05:22:03.629Z" },
+    { url = "https://files.pythonhosted.org/packages/47/26/d85fdaa33b31e0be9a8e6e70e66532e831acbf602f5f7175266ff6588c85/nab_project-0.0.33-py3-none-any.whl", hash = "sha256:de5d05b5edfe5dab90f2b075db8cf167c796c79869e7081ecff77dd858574277", size = 249733, upload-time = "2026-12-13T01:29:06.506Z" },
 ]
 
 [[package]]
 name = "nab-provider"
-version = "0.0.32"
+version = "0.0.33"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "nab-candidates" },
+    { name = "nab-index" },
     { name = "nab-markersets" },
     { name = "nab-resolver" },
     { name = "packaging" },
-    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/59/3f/a3e18802bf86ff0381fb3ba52651cf0599dc3d21d3645eff77e06f654f59/nab_provider-0.0.32.tar.gz", hash = "sha256:c232721133b7ed5d6a38479da7b4de7b127a26ef88ae1e7806bcc2c44eae3b37", size = 468484, upload-time = "2026-12-01T05:21:46.44Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/23/230f263edd41aa86ec082ca64e20f48444652f7c77e8eca090bffb4b4a62/nab_provider-0.0.33.tar.gz", hash = "sha256:48d1217f429ebb590a73909d85e8806eae399963f30269e2d34fa7c80af03b7a", size = 466726, upload-time = "2026-12-13T01:29:00.028Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/86/a9/d2a508e02be93b2992d3d5709d2d717d0ca7ad6111086f9ffdba232c7cc8/nab_provider-0.0.32-py3-none-any.whl", hash = "sha256:e4aeed83753eec71d447198ade51f44469b12cd8a5bcf801eda5bbd04a786e8f", size = 243461, upload-time = "2026-12-01T05:21:44.919Z" },
+    { url = "https://files.pythonhosted.org/packages/13/02/6a5e7515e5859afefa6269fb79afabe83fb0e8e0914701205cbce822c25c/nab_provider-0.0.33-py3-none-any.whl", hash = "sha256:2c437ad42e7ffaeb6e3f6945f6c71167645d72886a2bbdff812178466d55124a", size = 233136, upload-time = "2026-12-13T01:28:58.667Z" },
 ]
 
 [[package]]
 name = "nab-resolver"
-version = "0.0.32"
+version = "0.0.33"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e2/a8/5d0f875c9de58fec5932c35251378de9b37bbca8c7f22e3a55f0d8188a8d/nab_resolver-0.0.32.tar.gz", hash = "sha256:9384c343a456ab4ff19762f1d7c012c99dbf9c37be9e56493f871cfe5b30910a", size = 189671, upload-time = "2026-12-01T05:21:29.64Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/13/dd/d81de0ec833339f6d8a08eddd007dbc055827b62df8004e76f742fe58be3/nab_resolver-0.0.33.tar.gz", hash = "sha256:8f5e23fed1cfbd6d7ebdefe10ae5a8ce5a58d31a6aa33336f80d66bf16313f1c", size = 202118, upload-time = "2026-12-13T01:28:26.054Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/91/877103795457717b4837e2df46389f369ec75074606fba5e8b53db2ed159/nab_resolver-0.0.32-py3-none-any.whl", hash = "sha256:ff50ac51c23a03eeaed050f7624c8caff90640fd61aed8e722a83fb3b650cf74", size = 73072, upload-time = "2026-12-01T05:21:28.567Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/3b/2cf93531f23b2f20574d671611646b5b25faebc283e8d07f6df896c76c67/nab_resolver-0.0.33-py3-none-any.whl", hash = "sha256:08a57e65d2b9582b5933b1e2451340a942f4018a40d800414327784ab44be3fc", size = 79624, upload-time = "2026-12-13T01:28:24.782Z" },
 ]
 
 [[package]]
