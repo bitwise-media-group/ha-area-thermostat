@@ -31,6 +31,12 @@ dev = [
 
 [tool.uv]
 package = false
+# habluetooth 10 removed habluetooth.util.recover_adapter, which the
+# mock_bluetooth_adapters fixture of pytest-homeassistant-custom-component
+# (pinned to homeassistant 2026.10.x) still patches, so every test errors at
+# setup. Hold it below 10 until a pytest-homeassistant-custom-component
+# release tracks a Home Assistant that supports habluetooth 10.
+constraint-dependencies = ["habluetooth<10"]
 
 [tool.ruff]
 target-version = "py313"
